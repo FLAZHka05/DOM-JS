@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+
+
+<body>
+    <button>Hello</button>
+    <button class="button2">second button</button>
+
+    <p>Amazon Shipping culculator</p>
+    <input type="text" placeholder="cost of order" class="JS-cost-input" onkeydown="updateValue(event)">
+    <button onclick="CalculateTotal()">Calculate Shipping Cost</button>
+
+    <p class="JS-total-cost"></p>
+    <script>
+        window.document
+        window.console.log('hello from js')
+
+
+        function updateValue(event) {
+            if (event.key === 'Enter') {
+                CalculateTotal();
+            }
+        }
+
+        function CalculateTotal() {
+            const inputElement = document.querySelector('.JS-cost-input');
+            let cost = Number(inputElement.value) * 100;
+            if (cost < 4000) {
+                cost = cost + 1000;
+            }
+            document.querySelector('.JS-total-cost').innerHTML = `Total cost is $${cost/100}`;
+
+        }
+
+
+        // document.body.innerHTML = 'hello';
+        // document.title = 'good job'
+        // console.log(document.title)
+        // document.title = 'changed title'
+        // console.log(document.body)
+        // console.log(typeof document.body)
+
+        // console.log(document.body.innerHTML)
+        // document.body.innerHTML = '<button>Good morning USa</button>'
+
+        // console.log(document.querySelector('button').innerHTML)
+        // console.log(document.querySelector('button').innerHTML = 'click me')
+
+        // const buttonElement = (document.querySelector('.button2'))
+        // console.log(buttonElement)
+    </script>
+</body>
+
+</html>

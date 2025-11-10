@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <button onclick="Showconsole('Heads')">Heads</button>
+    <button onclick="Showconsole('Tails')">Tails</button>
+    <p class="JS-Choice"></p> -->
+
+
+
+    <input type="text" class="Submit" placeholder="write your name:" onkeydown="ShowName(event.key)">
+    <button onclick="ShowName()">Submit</button>
+    <p class="name"></p>
+    <script>
+        // function Showconsole(Choice) {
+        //     document.querySelector('.JS-Choice').innerHTML = `your chooce ${Choice}`
+        // }
+        function updateValue(event) {
+            if (event.key === 'Enter') {
+                ShowName();
+            }
+        }
+
+        function ShowName() {
+            let txt = document.querySelector(".Submit").value;
+            document.querySelector(".name").innerHTML = txt
+        }
+    </script>
+</body>
+
+</body>
+
+</html>
